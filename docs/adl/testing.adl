@@ -1,0 +1,8 @@
+ DESCRIPTION Define Domains
+ DEFINE SYSTEM Testing System as testing
+    DEFINE DOMAIN Student Signin as signin
+    DEFINE DOMAIN Test Loader as loader
+    DEFINE DOMAIN Question Sender as question_sender
+    DEFINE DOMAIN Answer Capture as answer_capture
+ ASSERT (Question Sender DEPENDS ONLY ON Test Loader)
+ ASSERT (CLASSES are only CONTAINED within SUBDOMAIN withing DOMAINS)
